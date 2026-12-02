@@ -3,15 +3,15 @@
   "season": 39,
   "wiki_title": "The_Amazing_Race_39",
   "wiki_url": "https://en.wikipedia.org/wiki/The_Amazing_Race_39",
-  "wiki_revid": 1384196855,
-  "wiki_timestamp": "2026-11-07T02:33:52Z",
+  "wiki_revid": 1389131862,
+  "wiki_timestamp": "2026-12-01T23:59:18Z",
   "infobox": {
     "n_teams": 13,
     "n_legs": 12,
     "distance_raw": "25,000 mi (40,000 km)",
     "distance_miles": 25000.0,
     "distance_km": 40000.0,
-    "n_episodes": 7,
+    "n_episodes": 10,
     "air_dates": "September 30, 2026 (2026-09-30) \u2013present",
     "filming_dates": "September 22 (2025-09-22) \u2013October 17, 2025 (2025-10-17)"
   },
@@ -101,6 +101,48 @@
       "status": "Eliminated 6th (in Colombo, Sri Lanka)"
     },
     {
+      "name": "Michelle Rozalski Patterson",
+      "age": 31,
+      "relationship": "Married Parents",
+      "hometown": "Rutherford, New Jersey",
+      "status": "Eliminated 7th (in Vientiane, Laos)"
+    },
+    {
+      "name": "Matt Patterson",
+      "age": 36,
+      "relationship": "Married Parents",
+      "hometown": "Rutherford, New Jersey",
+      "status": "Eliminated 7th (in Vientiane, Laos)"
+    },
+    {
+      "name": "Ann-Marie Tejcek",
+      "age": 56,
+      "relationship": "Mother & Daughter",
+      "hometown": "Carmel, Indiana",
+      "status": "Eliminated 8th (in Vang Vieng, Laos)"
+    },
+    {
+      "name": "Riley Tejcek",
+      "age": 29,
+      "relationship": "Mother & Daughter",
+      "hometown": "San Diego, California",
+      "status": "Eliminated 8th (in Vang Vieng, Laos)"
+    },
+    {
+      "name": "Daisha Wilks",
+      "age": 28,
+      "relationship": "Dating",
+      "hometown": "Flat Rock, Alabama",
+      "status": "Eliminated 9th (in Melbourne, Australia)"
+    },
+    {
+      "name": "Dalton Hamby",
+      "age": 27,
+      "relationship": "Dating",
+      "hometown": "Jacksonville, Alabama",
+      "status": "Eliminated 9th (in Melbourne, Australia)"
+    },
+    {
       "name": "Ali Krieger",
       "age": 42,
       "relationship": "Pro Athletes/Moms",
@@ -112,20 +154,6 @@
       "age": 44,
       "relationship": "Pro Athletes/Moms",
       "hometown": "Silver Spring, Maryland",
-      "status": "Participating"
-    },
-    {
-      "name": "Ann-Marie Tejcek",
-      "age": 56,
-      "relationship": "Mother & Daughter",
-      "hometown": "Carmel, Indiana",
-      "status": "Participating"
-    },
-    {
-      "name": "Riley Tejcek",
-      "age": 29,
-      "relationship": "Mother & Daughter",
-      "hometown": "San Diego, California",
       "status": "Participating"
     },
     {
@@ -157,20 +185,6 @@
       "status": "Participating"
     },
     {
-      "name": "Daisha Wilks",
-      "age": 28,
-      "relationship": "Dating",
-      "hometown": "Flat Rock, Alabama",
-      "status": "Participating"
-    },
-    {
-      "name": "Dalton Hamby",
-      "age": 27,
-      "relationship": "Dating",
-      "hometown": "Jacksonville, Alabama",
-      "status": "Participating"
-    },
-    {
       "name": "Erin Taylor",
       "age": 28,
       "relationship": "Married",
@@ -183,30 +197,16 @@
       "relationship": "Married",
       "hometown": "Fort Lauderdale, Florida",
       "status": "Participating"
-    },
-    {
-      "name": "Michelle Rozalski Patterson",
-      "age": 31,
-      "relationship": "Married Parents",
-      "hometown": "Rutherford, New Jersey",
-      "status": "Participating"
-    },
-    {
-      "name": "Matt Patterson",
-      "age": 36,
-      "relationship": "Married Parents",
-      "hometown": "Rutherford, New Jersey",
-      "status": "Participating"
     }
   ],
   "results": [
     {
-      "team_name": "Ali & Joanna",
+      "team_name": "Conner & Garrett",
       "placements": [
         {
           "leg_label": "1",
-          "raw_cell": "10th",
-          "placement": 10,
+          "raw_cell": "2nd",
+          "placement": 2,
           "is_non_elimination": false,
           "fast_forward": false,
           "uturn": false,
@@ -215,8 +215,8 @@
         },
         {
           "leg_label": "2",
-          "raw_cell": "1st",
-          "placement": 1,
+          "raw_cell": "9th",
+          "placement": 9,
           "is_non_elimination": false,
           "fast_forward": false,
           "uturn": false,
@@ -225,6 +225,26 @@
         },
         {
           "leg_label": "3",
+          "raw_cell": "4th",
+          "placement": 4,
+          "is_non_elimination": false,
+          "fast_forward": false,
+          "uturn": false,
+          "yield": false,
+          "speed_bump": false
+        },
+        {
+          "leg_label": "4",
+          "raw_cell": "5th",
+          "placement": 5,
+          "is_non_elimination": false,
+          "fast_forward": false,
+          "uturn": false,
+          "yield": false,
+          "speed_bump": false
+        },
+        {
+          "leg_label": "5",
           "raw_cell": "3rd",
           "placement": 3,
           "is_non_elimination": false,
@@ -234,29 +254,9 @@
           "speed_bump": false
         },
         {
-          "leg_label": "4",
-          "raw_cell": "8th",
-          "placement": 8,
-          "is_non_elimination": false,
-          "fast_forward": false,
-          "uturn": false,
-          "yield": false,
-          "speed_bump": false
-        },
-        {
-          "leg_label": "5",
-          "raw_cell": "5th \u025b",
-          "placement": 5,
-          "is_non_elimination": false,
-          "fast_forward": false,
-          "uturn": false,
-          "yield": false,
-          "speed_bump": false
-        },
-        {
           "leg_label": "6 +",
-          "raw_cell": "7th",
-          "placement": 7,
+          "raw_cell": "3rd \u025b",
+          "placement": 3,
           "is_non_elimination": false,
           "fast_forward": false,
           "uturn": false,
@@ -265,8 +265,8 @@
         },
         {
           "leg_label": "7",
-          "raw_cell": "1st",
-          "placement": 1,
+          "raw_cell": "4th",
+          "placement": 4,
           "is_non_elimination": false,
           "fast_forward": false,
           "uturn": false,
@@ -275,8 +275,8 @@
         },
         {
           "leg_label": "8",
-          "raw_cell": "",
-          "placement": null,
+          "raw_cell": "3rd",
+          "placement": 3,
           "is_non_elimination": false,
           "fast_forward": false,
           "uturn": false,
@@ -285,8 +285,8 @@
         },
         {
           "leg_label": "9",
-          "raw_cell": "",
-          "placement": null,
+          "raw_cell": "3rd",
+          "placement": 3,
           "is_non_elimination": false,
           "fast_forward": false,
           "uturn": false,
@@ -295,8 +295,8 @@
         },
         {
           "leg_label": "10",
-          "raw_cell": "",
-          "placement": null,
+          "raw_cell": "1st",
+          "placement": 1,
           "is_non_elimination": false,
           "fast_forward": false,
           "uturn": false,
@@ -400,6 +400,36 @@
         },
         {
           "leg_label": "8",
+          "raw_cell": "6th",
+          "placement": 6,
+          "is_non_elimination": false,
+          "fast_forward": false,
+          "uturn": false,
+          "yield": false,
+          "speed_bump": false
+        },
+        {
+          "leg_label": "9",
+          "raw_cell": "5th",
+          "placement": 5,
+          "is_non_elimination": false,
+          "fast_forward": false,
+          "uturn": false,
+          "yield": false,
+          "speed_bump": false
+        },
+        {
+          "leg_label": "10",
+          "raw_cell": "2nd",
+          "placement": 2,
+          "is_non_elimination": false,
+          "fast_forward": false,
+          "uturn": false,
+          "yield": false,
+          "speed_bump": false
+        },
+        {
+          "leg_label": "11",
           "raw_cell": "",
           "placement": null,
           "is_non_elimination": false,
@@ -409,9 +439,479 @@
           "speed_bump": false
         },
         {
-          "leg_label": "9",
+          "leg_label": "12",
           "raw_cell": "",
           "placement": null,
+          "is_non_elimination": false,
+          "fast_forward": false,
+          "uturn": false,
+          "yield": false,
+          "speed_bump": false
+        }
+      ]
+    },
+    {
+      "team_name": "Ali & Joanna",
+      "placements": [
+        {
+          "leg_label": "1",
+          "raw_cell": "10th",
+          "placement": 10,
+          "is_non_elimination": false,
+          "fast_forward": false,
+          "uturn": false,
+          "yield": false,
+          "speed_bump": false
+        },
+        {
+          "leg_label": "2",
+          "raw_cell": "1st",
+          "placement": 1,
+          "is_non_elimination": false,
+          "fast_forward": false,
+          "uturn": false,
+          "yield": false,
+          "speed_bump": false
+        },
+        {
+          "leg_label": "3",
+          "raw_cell": "3rd",
+          "placement": 3,
+          "is_non_elimination": false,
+          "fast_forward": false,
+          "uturn": false,
+          "yield": false,
+          "speed_bump": false
+        },
+        {
+          "leg_label": "4",
+          "raw_cell": "8th",
+          "placement": 8,
+          "is_non_elimination": false,
+          "fast_forward": false,
+          "uturn": false,
+          "yield": false,
+          "speed_bump": false
+        },
+        {
+          "leg_label": "5",
+          "raw_cell": "5th \u025b",
+          "placement": 5,
+          "is_non_elimination": false,
+          "fast_forward": false,
+          "uturn": false,
+          "yield": false,
+          "speed_bump": false
+        },
+        {
+          "leg_label": "6 +",
+          "raw_cell": "7th",
+          "placement": 7,
+          "is_non_elimination": false,
+          "fast_forward": false,
+          "uturn": false,
+          "yield": false,
+          "speed_bump": false
+        },
+        {
+          "leg_label": "7",
+          "raw_cell": "1st",
+          "placement": 1,
+          "is_non_elimination": false,
+          "fast_forward": false,
+          "uturn": false,
+          "yield": false,
+          "speed_bump": false
+        },
+        {
+          "leg_label": "8",
+          "raw_cell": "5th",
+          "placement": 5,
+          "is_non_elimination": false,
+          "fast_forward": false,
+          "uturn": false,
+          "yield": false,
+          "speed_bump": false
+        },
+        {
+          "leg_label": "9",
+          "raw_cell": "4th",
+          "placement": 4,
+          "is_non_elimination": false,
+          "fast_forward": false,
+          "uturn": false,
+          "yield": false,
+          "speed_bump": false
+        },
+        {
+          "leg_label": "10",
+          "raw_cell": "3rd",
+          "placement": 3,
+          "is_non_elimination": false,
+          "fast_forward": false,
+          "uturn": false,
+          "yield": false,
+          "speed_bump": false
+        },
+        {
+          "leg_label": "11",
+          "raw_cell": "",
+          "placement": null,
+          "is_non_elimination": false,
+          "fast_forward": false,
+          "uturn": false,
+          "yield": false,
+          "speed_bump": false
+        },
+        {
+          "leg_label": "12",
+          "raw_cell": "",
+          "placement": null,
+          "is_non_elimination": false,
+          "fast_forward": false,
+          "uturn": false,
+          "yield": false,
+          "speed_bump": false
+        }
+      ]
+    },
+    {
+      "team_name": "Erin & Javi",
+      "placements": [
+        {
+          "leg_label": "1",
+          "raw_cell": "1st \u025b",
+          "placement": 1,
+          "is_non_elimination": false,
+          "fast_forward": false,
+          "uturn": false,
+          "yield": false,
+          "speed_bump": false
+        },
+        {
+          "leg_label": "2",
+          "raw_cell": "7th",
+          "placement": 7,
+          "is_non_elimination": false,
+          "fast_forward": false,
+          "uturn": false,
+          "yield": false,
+          "speed_bump": false
+        },
+        {
+          "leg_label": "3",
+          "raw_cell": "8th",
+          "placement": 8,
+          "is_non_elimination": false,
+          "fast_forward": false,
+          "uturn": false,
+          "yield": false,
+          "speed_bump": false
+        },
+        {
+          "leg_label": "4",
+          "raw_cell": "3rd",
+          "placement": 3,
+          "is_non_elimination": false,
+          "fast_forward": false,
+          "uturn": false,
+          "yield": false,
+          "speed_bump": false
+        },
+        {
+          "leg_label": "5",
+          "raw_cell": "8th",
+          "placement": 8,
+          "is_non_elimination": false,
+          "fast_forward": false,
+          "uturn": false,
+          "yield": false,
+          "speed_bump": false
+        },
+        {
+          "leg_label": "6 +",
+          "raw_cell": "5th",
+          "placement": 5,
+          "is_non_elimination": false,
+          "fast_forward": false,
+          "uturn": false,
+          "yield": false,
+          "speed_bump": false
+        },
+        {
+          "leg_label": "7",
+          "raw_cell": "6th",
+          "placement": 6,
+          "is_non_elimination": false,
+          "fast_forward": false,
+          "uturn": false,
+          "yield": false,
+          "speed_bump": false
+        },
+        {
+          "leg_label": "8",
+          "raw_cell": "2nd \u2283",
+          "placement": 2,
+          "is_non_elimination": false,
+          "fast_forward": false,
+          "uturn": false,
+          "yield": false,
+          "speed_bump": false
+        },
+        {
+          "leg_label": "9",
+          "raw_cell": "2nd",
+          "placement": 2,
+          "is_non_elimination": false,
+          "fast_forward": false,
+          "uturn": false,
+          "yield": false,
+          "speed_bump": false
+        },
+        {
+          "leg_label": "10",
+          "raw_cell": "4th",
+          "placement": 4,
+          "is_non_elimination": false,
+          "fast_forward": false,
+          "uturn": false,
+          "yield": false,
+          "speed_bump": false
+        },
+        {
+          "leg_label": "11",
+          "raw_cell": "",
+          "placement": null,
+          "is_non_elimination": false,
+          "fast_forward": false,
+          "uturn": false,
+          "yield": false,
+          "speed_bump": false
+        },
+        {
+          "leg_label": "12",
+          "raw_cell": "",
+          "placement": null,
+          "is_non_elimination": false,
+          "fast_forward": false,
+          "uturn": false,
+          "yield": false,
+          "speed_bump": false
+        }
+      ]
+    },
+    {
+      "team_name": "Daisha & Dalton",
+      "placements": [
+        {
+          "leg_label": "1",
+          "raw_cell": "12th",
+          "placement": 12,
+          "is_non_elimination": false,
+          "fast_forward": false,
+          "uturn": false,
+          "yield": false,
+          "speed_bump": false
+        },
+        {
+          "leg_label": "2",
+          "raw_cell": "6th \u025b",
+          "placement": 6,
+          "is_non_elimination": false,
+          "fast_forward": false,
+          "uturn": false,
+          "yield": false,
+          "speed_bump": false
+        },
+        {
+          "leg_label": "3",
+          "raw_cell": "9th",
+          "placement": 9,
+          "is_non_elimination": false,
+          "fast_forward": false,
+          "uturn": false,
+          "yield": false,
+          "speed_bump": false
+        },
+        {
+          "leg_label": "4",
+          "raw_cell": "4th",
+          "placement": 4,
+          "is_non_elimination": false,
+          "fast_forward": false,
+          "uturn": false,
+          "yield": false,
+          "speed_bump": false
+        },
+        {
+          "leg_label": "5",
+          "raw_cell": "2nd",
+          "placement": 2,
+          "is_non_elimination": false,
+          "fast_forward": false,
+          "uturn": false,
+          "yield": false,
+          "speed_bump": false
+        },
+        {
+          "leg_label": "6 +",
+          "raw_cell": "2nd",
+          "placement": 2,
+          "is_non_elimination": false,
+          "fast_forward": false,
+          "uturn": false,
+          "yield": false,
+          "speed_bump": false
+        },
+        {
+          "leg_label": "7",
+          "raw_cell": "7th \u2282",
+          "placement": 7,
+          "is_non_elimination": false,
+          "fast_forward": false,
+          "uturn": false,
+          "yield": false,
+          "speed_bump": false
+        },
+        {
+          "leg_label": "8",
+          "raw_cell": "4th \u2282",
+          "placement": 4,
+          "is_non_elimination": false,
+          "fast_forward": false,
+          "uturn": false,
+          "yield": false,
+          "speed_bump": false
+        },
+        {
+          "leg_label": "9",
+          "raw_cell": "1st",
+          "placement": 1,
+          "is_non_elimination": false,
+          "fast_forward": false,
+          "uturn": false,
+          "yield": false,
+          "speed_bump": false
+        },
+        {
+          "leg_label": "10",
+          "raw_cell": "5th \u2020",
+          "placement": 5,
+          "is_non_elimination": false,
+          "fast_forward": false,
+          "uturn": false,
+          "yield": false,
+          "speed_bump": false
+        },
+        {
+          "leg_label": "11",
+          "raw_cell": "",
+          "placement": null,
+          "is_non_elimination": false,
+          "fast_forward": false,
+          "uturn": false,
+          "yield": false,
+          "speed_bump": false
+        },
+        {
+          "leg_label": "12",
+          "raw_cell": "",
+          "placement": null,
+          "is_non_elimination": false,
+          "fast_forward": false,
+          "uturn": false,
+          "yield": false,
+          "speed_bump": false
+        }
+      ]
+    },
+    {
+      "team_name": "Ann-Marie & Riley",
+      "placements": [
+        {
+          "leg_label": "1",
+          "raw_cell": "7th",
+          "placement": 7,
+          "is_non_elimination": false,
+          "fast_forward": false,
+          "uturn": false,
+          "yield": false,
+          "speed_bump": false
+        },
+        {
+          "leg_label": "2",
+          "raw_cell": "4th",
+          "placement": 4,
+          "is_non_elimination": false,
+          "fast_forward": false,
+          "uturn": false,
+          "yield": false,
+          "speed_bump": false
+        },
+        {
+          "leg_label": "3",
+          "raw_cell": "1st \u025b",
+          "placement": 1,
+          "is_non_elimination": false,
+          "fast_forward": false,
+          "uturn": false,
+          "yield": false,
+          "speed_bump": false
+        },
+        {
+          "leg_label": "4",
+          "raw_cell": "7th",
+          "placement": 7,
+          "is_non_elimination": false,
+          "fast_forward": false,
+          "uturn": false,
+          "yield": false,
+          "speed_bump": false
+        },
+        {
+          "leg_label": "5",
+          "raw_cell": "4th",
+          "placement": 4,
+          "is_non_elimination": false,
+          "fast_forward": false,
+          "uturn": false,
+          "yield": false,
+          "speed_bump": false
+        },
+        {
+          "leg_label": "6 +",
+          "raw_cell": "6th",
+          "placement": 6,
+          "is_non_elimination": false,
+          "fast_forward": false,
+          "uturn": false,
+          "yield": false,
+          "speed_bump": false
+        },
+        {
+          "leg_label": "7",
+          "raw_cell": "5th",
+          "placement": 5,
+          "is_non_elimination": false,
+          "fast_forward": false,
+          "uturn": false,
+          "yield": false,
+          "speed_bump": false
+        },
+        {
+          "leg_label": "8",
+          "raw_cell": "1st \u2283",
+          "placement": 1,
+          "is_non_elimination": false,
+          "fast_forward": false,
+          "uturn": false,
+          "yield": false,
+          "speed_bump": false
+        },
+        {
+          "leg_label": "9",
+          "raw_cell": "6th \u2020",
+          "placement": 6,
           "is_non_elimination": false,
           "fast_forward": false,
           "uturn": false,
@@ -525,508 +1025,8 @@
         },
         {
           "leg_label": "8",
-          "raw_cell": "",
-          "placement": null,
-          "is_non_elimination": false,
-          "fast_forward": false,
-          "uturn": false,
-          "yield": false,
-          "speed_bump": false
-        },
-        {
-          "leg_label": "9",
-          "raw_cell": "",
-          "placement": null,
-          "is_non_elimination": false,
-          "fast_forward": false,
-          "uturn": false,
-          "yield": false,
-          "speed_bump": false
-        },
-        {
-          "leg_label": "10",
-          "raw_cell": "",
-          "placement": null,
-          "is_non_elimination": false,
-          "fast_forward": false,
-          "uturn": false,
-          "yield": false,
-          "speed_bump": false
-        },
-        {
-          "leg_label": "11",
-          "raw_cell": "",
-          "placement": null,
-          "is_non_elimination": false,
-          "fast_forward": false,
-          "uturn": false,
-          "yield": false,
-          "speed_bump": false
-        },
-        {
-          "leg_label": "12",
-          "raw_cell": "",
-          "placement": null,
-          "is_non_elimination": false,
-          "fast_forward": false,
-          "uturn": false,
-          "yield": false,
-          "speed_bump": false
-        }
-      ]
-    },
-    {
-      "team_name": "Conner & Garrett",
-      "placements": [
-        {
-          "leg_label": "1",
-          "raw_cell": "2nd",
-          "placement": 2,
-          "is_non_elimination": false,
-          "fast_forward": false,
-          "uturn": false,
-          "yield": false,
-          "speed_bump": false
-        },
-        {
-          "leg_label": "2",
-          "raw_cell": "9th",
-          "placement": 9,
-          "is_non_elimination": false,
-          "fast_forward": false,
-          "uturn": false,
-          "yield": false,
-          "speed_bump": false
-        },
-        {
-          "leg_label": "3",
-          "raw_cell": "4th",
-          "placement": 4,
-          "is_non_elimination": false,
-          "fast_forward": false,
-          "uturn": false,
-          "yield": false,
-          "speed_bump": false
-        },
-        {
-          "leg_label": "4",
-          "raw_cell": "5th",
-          "placement": 5,
-          "is_non_elimination": false,
-          "fast_forward": false,
-          "uturn": false,
-          "yield": false,
-          "speed_bump": false
-        },
-        {
-          "leg_label": "5",
-          "raw_cell": "3rd",
-          "placement": 3,
-          "is_non_elimination": false,
-          "fast_forward": false,
-          "uturn": false,
-          "yield": false,
-          "speed_bump": false
-        },
-        {
-          "leg_label": "6 +",
-          "raw_cell": "3rd \u025b",
-          "placement": 3,
-          "is_non_elimination": false,
-          "fast_forward": false,
-          "uturn": false,
-          "yield": false,
-          "speed_bump": false
-        },
-        {
-          "leg_label": "7",
-          "raw_cell": "4th",
-          "placement": 4,
-          "is_non_elimination": false,
-          "fast_forward": false,
-          "uturn": false,
-          "yield": false,
-          "speed_bump": false
-        },
-        {
-          "leg_label": "8",
-          "raw_cell": "",
-          "placement": null,
-          "is_non_elimination": false,
-          "fast_forward": false,
-          "uturn": false,
-          "yield": false,
-          "speed_bump": false
-        },
-        {
-          "leg_label": "9",
-          "raw_cell": "",
-          "placement": null,
-          "is_non_elimination": false,
-          "fast_forward": false,
-          "uturn": false,
-          "yield": false,
-          "speed_bump": false
-        },
-        {
-          "leg_label": "10",
-          "raw_cell": "",
-          "placement": null,
-          "is_non_elimination": false,
-          "fast_forward": false,
-          "uturn": false,
-          "yield": false,
-          "speed_bump": false
-        },
-        {
-          "leg_label": "11",
-          "raw_cell": "",
-          "placement": null,
-          "is_non_elimination": false,
-          "fast_forward": false,
-          "uturn": false,
-          "yield": false,
-          "speed_bump": false
-        },
-        {
-          "leg_label": "12",
-          "raw_cell": "",
-          "placement": null,
-          "is_non_elimination": false,
-          "fast_forward": false,
-          "uturn": false,
-          "yield": false,
-          "speed_bump": false
-        }
-      ]
-    },
-    {
-      "team_name": "Ann-Marie & Riley",
-      "placements": [
-        {
-          "leg_label": "1",
-          "raw_cell": "7th",
+          "raw_cell": "7th \u2020 \u2282",
           "placement": 7,
-          "is_non_elimination": false,
-          "fast_forward": false,
-          "uturn": false,
-          "yield": false,
-          "speed_bump": false
-        },
-        {
-          "leg_label": "2",
-          "raw_cell": "4th",
-          "placement": 4,
-          "is_non_elimination": false,
-          "fast_forward": false,
-          "uturn": false,
-          "yield": false,
-          "speed_bump": false
-        },
-        {
-          "leg_label": "3",
-          "raw_cell": "1st \u025b",
-          "placement": 1,
-          "is_non_elimination": false,
-          "fast_forward": false,
-          "uturn": false,
-          "yield": false,
-          "speed_bump": false
-        },
-        {
-          "leg_label": "4",
-          "raw_cell": "7th",
-          "placement": 7,
-          "is_non_elimination": false,
-          "fast_forward": false,
-          "uturn": false,
-          "yield": false,
-          "speed_bump": false
-        },
-        {
-          "leg_label": "5",
-          "raw_cell": "4th",
-          "placement": 4,
-          "is_non_elimination": false,
-          "fast_forward": false,
-          "uturn": false,
-          "yield": false,
-          "speed_bump": false
-        },
-        {
-          "leg_label": "6 +",
-          "raw_cell": "6th",
-          "placement": 6,
-          "is_non_elimination": false,
-          "fast_forward": false,
-          "uturn": false,
-          "yield": false,
-          "speed_bump": false
-        },
-        {
-          "leg_label": "7",
-          "raw_cell": "5th",
-          "placement": 5,
-          "is_non_elimination": false,
-          "fast_forward": false,
-          "uturn": false,
-          "yield": false,
-          "speed_bump": false
-        },
-        {
-          "leg_label": "8",
-          "raw_cell": "",
-          "placement": null,
-          "is_non_elimination": false,
-          "fast_forward": false,
-          "uturn": false,
-          "yield": false,
-          "speed_bump": false
-        },
-        {
-          "leg_label": "9",
-          "raw_cell": "",
-          "placement": null,
-          "is_non_elimination": false,
-          "fast_forward": false,
-          "uturn": false,
-          "yield": false,
-          "speed_bump": false
-        },
-        {
-          "leg_label": "10",
-          "raw_cell": "",
-          "placement": null,
-          "is_non_elimination": false,
-          "fast_forward": false,
-          "uturn": false,
-          "yield": false,
-          "speed_bump": false
-        },
-        {
-          "leg_label": "11",
-          "raw_cell": "",
-          "placement": null,
-          "is_non_elimination": false,
-          "fast_forward": false,
-          "uturn": false,
-          "yield": false,
-          "speed_bump": false
-        },
-        {
-          "leg_label": "12",
-          "raw_cell": "",
-          "placement": null,
-          "is_non_elimination": false,
-          "fast_forward": false,
-          "uturn": false,
-          "yield": false,
-          "speed_bump": false
-        }
-      ]
-    },
-    {
-      "team_name": "Erin & Javi",
-      "placements": [
-        {
-          "leg_label": "1",
-          "raw_cell": "1st \u025b",
-          "placement": 1,
-          "is_non_elimination": false,
-          "fast_forward": false,
-          "uturn": false,
-          "yield": false,
-          "speed_bump": false
-        },
-        {
-          "leg_label": "2",
-          "raw_cell": "7th",
-          "placement": 7,
-          "is_non_elimination": false,
-          "fast_forward": false,
-          "uturn": false,
-          "yield": false,
-          "speed_bump": false
-        },
-        {
-          "leg_label": "3",
-          "raw_cell": "8th",
-          "placement": 8,
-          "is_non_elimination": false,
-          "fast_forward": false,
-          "uturn": false,
-          "yield": false,
-          "speed_bump": false
-        },
-        {
-          "leg_label": "4",
-          "raw_cell": "3rd",
-          "placement": 3,
-          "is_non_elimination": false,
-          "fast_forward": false,
-          "uturn": false,
-          "yield": false,
-          "speed_bump": false
-        },
-        {
-          "leg_label": "5",
-          "raw_cell": "8th",
-          "placement": 8,
-          "is_non_elimination": false,
-          "fast_forward": false,
-          "uturn": false,
-          "yield": false,
-          "speed_bump": false
-        },
-        {
-          "leg_label": "6 +",
-          "raw_cell": "5th",
-          "placement": 5,
-          "is_non_elimination": false,
-          "fast_forward": false,
-          "uturn": false,
-          "yield": false,
-          "speed_bump": false
-        },
-        {
-          "leg_label": "7",
-          "raw_cell": "6th",
-          "placement": 6,
-          "is_non_elimination": false,
-          "fast_forward": false,
-          "uturn": false,
-          "yield": false,
-          "speed_bump": false
-        },
-        {
-          "leg_label": "8",
-          "raw_cell": "",
-          "placement": null,
-          "is_non_elimination": false,
-          "fast_forward": false,
-          "uturn": false,
-          "yield": false,
-          "speed_bump": false
-        },
-        {
-          "leg_label": "9",
-          "raw_cell": "",
-          "placement": null,
-          "is_non_elimination": false,
-          "fast_forward": false,
-          "uturn": false,
-          "yield": false,
-          "speed_bump": false
-        },
-        {
-          "leg_label": "10",
-          "raw_cell": "",
-          "placement": null,
-          "is_non_elimination": false,
-          "fast_forward": false,
-          "uturn": false,
-          "yield": false,
-          "speed_bump": false
-        },
-        {
-          "leg_label": "11",
-          "raw_cell": "",
-          "placement": null,
-          "is_non_elimination": false,
-          "fast_forward": false,
-          "uturn": false,
-          "yield": false,
-          "speed_bump": false
-        },
-        {
-          "leg_label": "12",
-          "raw_cell": "",
-          "placement": null,
-          "is_non_elimination": false,
-          "fast_forward": false,
-          "uturn": false,
-          "yield": false,
-          "speed_bump": false
-        }
-      ]
-    },
-    {
-      "team_name": "Daisha & Dalton",
-      "placements": [
-        {
-          "leg_label": "1",
-          "raw_cell": "12th",
-          "placement": 12,
-          "is_non_elimination": false,
-          "fast_forward": false,
-          "uturn": false,
-          "yield": false,
-          "speed_bump": false
-        },
-        {
-          "leg_label": "2",
-          "raw_cell": "6th \u025b",
-          "placement": 6,
-          "is_non_elimination": false,
-          "fast_forward": false,
-          "uturn": false,
-          "yield": false,
-          "speed_bump": false
-        },
-        {
-          "leg_label": "3",
-          "raw_cell": "9th",
-          "placement": 9,
-          "is_non_elimination": false,
-          "fast_forward": false,
-          "uturn": false,
-          "yield": false,
-          "speed_bump": false
-        },
-        {
-          "leg_label": "4",
-          "raw_cell": "4th",
-          "placement": 4,
-          "is_non_elimination": false,
-          "fast_forward": false,
-          "uturn": false,
-          "yield": false,
-          "speed_bump": false
-        },
-        {
-          "leg_label": "5",
-          "raw_cell": "2nd",
-          "placement": 2,
-          "is_non_elimination": false,
-          "fast_forward": false,
-          "uturn": false,
-          "yield": false,
-          "speed_bump": false
-        },
-        {
-          "leg_label": "6 +",
-          "raw_cell": "2nd",
-          "placement": 2,
-          "is_non_elimination": false,
-          "fast_forward": false,
-          "uturn": false,
-          "yield": false,
-          "speed_bump": false
-        },
-        {
-          "leg_label": "7",
-          "raw_cell": "7th \u2282",
-          "placement": 7,
-          "is_non_elimination": false,
-          "fast_forward": false,
-          "uturn": false,
-          "yield": false,
-          "speed_bump": false
-        },
-        {
-          "leg_label": "8",
-          "raw_cell": "",
-          "placement": null,
           "is_non_elimination": false,
           "fast_forward": false,
           "uturn": false,
@@ -1915,42 +1915,42 @@
       "episode": 449,
       "title": "The Amazing Nightmare",
       "air_date": "2026-11-04",
-      "viewers_millions": null,
+      "viewers_millions": 2.82,
       "raw_row": [
         "449",
         "7",
         "\"The Amazing Nightmare\"",
         "November 4, 2026 ( 2026-11-04 )",
-        "TBD",
-        "TBA"
+        "2.82",
+        "0.4/6"
       ]
     },
     {
       "episode": 450,
       "title": "Million Dollar Moves",
       "air_date": "2026-11-11",
-      "viewers_millions": null,
+      "viewers_millions": 2.65,
       "raw_row": [
         "450",
         "8",
         "\"Million Dollar Moves\"",
         "November 11, 2026 ( 2026-11-11 )",
-        "TBD",
-        "TBA"
+        "2.65",
+        "0.4/NA"
       ]
     },
     {
       "episode": 451,
       "title": "A Double-Edged Sword with an Alliance",
       "air_date": "2026-11-18",
-      "viewers_millions": null,
+      "viewers_millions": 2.51,
       "raw_row": [
         "451",
         "9",
         "\"A Double-Edged Sword with an Alliance\"",
         "November 18, 2026 ( 2026-11-18 )",
-        "TBD",
-        "TBA"
+        "2.51",
+        "0.4/NA"
       ]
     },
     {
@@ -1963,6 +1963,34 @@
         "10",
         "\"We're Not Their Friends\"",
         "November 25, 2026 ( 2026-11-25 )",
+        "TBD",
+        "TBA"
+      ]
+    },
+    {
+      "episode": 453,
+      "title": "Woman of My Word",
+      "air_date": "2026-12-02",
+      "viewers_millions": null,
+      "raw_row": [
+        "453",
+        "11",
+        "\"Woman of My Word\"",
+        "December 2, 2026 ( 2026-12-02 )",
+        "TBD",
+        "TBA"
+      ]
+    },
+    {
+      "episode": 454,
+      "title": "Trust Yourself, Trust Your Confidence",
+      "air_date": "2026-12-09",
+      "viewers_millions": null,
+      "raw_row": [
+        "454",
+        "12",
+        "\"Trust Yourself, Trust Your Confidence\"",
+        "December 9, 2026 ( 2026-12-09 )",
         "TBD",
         "TBA"
       ]
@@ -2094,11 +2122,11 @@
       "tasks": [
         {
           "task_type": "Roadblock",
-          "description": "In this leg's first Roadblock, one team member had to harvest grapes and grind them using a manual grape crusher to produce must, used to make raki, to receive their next clue. Teams encountered a Driver's Seat at the Roadblock, where the first team to arrive determined how many pounds of must racers had to produce. Michelle & Matt publicly assigned 50 pounds to themselves, Ann-Marie & Riley, and Erin & Javi; 75 pounds to Conner & Garrett, Dafina & Saran, and Daisha & Dalton; and 100 pounds to Ali & Joanna, Anuar & Andrea, and Doug & Dylan."
+          "description": "In this leg's first Roadblock, one team member had to harvest grapes and grind them using a manual grape crusher to produce must, used to make raki, to receive their next clue. Teams encountered a Driver's Seat at the Roadblock, where the first team to arrive determined how many pounds of must racers had to produce. Michelle & Matt publicly assigned 50 pounds (22.6 kg) to themselves, Ann-Marie & Riley, and Erin & Javi; 75 pounds (34.01 kg) to Conner & Garrett, Dafina & Saran, and Daisha & Dalton; and 100 pounds (45.3 kg) to Ali & Joanna, Anuar & Andrea, and Doug & Dylan. Ali & Joanna used their Express Pass to bypass this task."
         },
         {
           "task_type": "Roadblock",
-          "description": "After the first Roadblock, teams had to drive to Instituti i Artit Kulinar Royal to find their next clue. Ali & Joanna used their Express Pass to bypass this task."
+          "description": "After the first Roadblock, teams had to drive to Instituti i Artit Kulinar Royal to find their next clue."
         },
         {
           "task_type": "Roadblock",
@@ -2159,11 +2187,11 @@
       "tasks": [
         {
           "task_type": "Detour",
-          "description": "This leg's Detour was a choice between Dry Out or Sell Out. In Dry Out, teams had to lay out fish to dry until they completely covered a mat to receive their next clue. In Sell Out, teams had to bring fish to an auction and sell them until they earned \u20a85,000 to receive their next clue."
+          "description": "This leg's Detour was a choice between Dry Out or Sell Out. In Dry Out, teams had to lay out fish to dry until they completely covered a mat to receive their next clue. In Sell Out, teams had to bring fish to an auction and sell them until they earned \u20a85,000 (approximately US$16.5) to receive their next clue."
         },
         {
           "task_type": "Detour",
-          "description": "After the Detour, teams had to had to travel by tuk-tuk to the Negombo Bus Terminal and then by bus to Mada Park, which had their next clue."
+          "description": "After the Detour, teams had to travel by tuk-tuk to the Negombo Bus Terminal and then by bus to Mada Park, which had their next clue."
         },
         {
           "task_type": "Roadblock",
@@ -2179,48 +2207,105 @@
       "leg_number": 8,
       "route_header": "Sri Lanka \u2192 Laos",
       "itinerary": [
-        "Vientiane, Laos"
+        "Colombo (Independence Square)",
+        "Colombo (Bandaranaike International Airport) \u2192 Vientiane, Laos (Wattay International Airport)",
+        "Vientiane (Patuxai)",
+        "Vientiane (Thong Khan Kham Market)",
+        "Vientiane (Wat Thong Khankham)",
+        "Vientiane (Lao National Circus)",
+        "Vientiane (Wat Si Saket)",
+        "Vientiane (Buddha Park)"
       ],
-      "narrative": "",
-      "tasks": []
+      "narrative": "At the start of this leg, teams were instructed to fly to Vientiane, Laos. Once there, teams found their next clue by the Patuxai monument. This leg featured a Double U-Turn. Erin & Javi chose to use the U-Turn on Michelle & Matt, while Ann-Marie & Riley chose to use the U-Turn on Daisha & Dalton. At the Pit Stop, teams received letters from their loved ones.",
+      "tasks": [
+        {
+          "task_type": "Detour",
+          "description": "This leg's Detour was a choice between Something to Taste or Nothing to Waste. In Something to Taste, teams had to purchase 11 ingredients from a list written in Lao and cook larb to receive their next clue. In Nothing to Waste, teams had to deliver 15 Beerlao crates with empty beer bottles to a recycling truck and then load 60 additional crates onto the truck to receive their next clue."
+        },
+        {
+          "task_type": "Detour",
+          "description": "After the Detour, teams found their next clue at Wat Thong Khankham before traveling to the Lao National Circus. There, teams had to perform a Muay Lao kickboxing routine to receive their next clue sending them to Wat Si Saket."
+        },
+        {
+          "task_type": "Roadblock",
+          "description": "In this leg's Roadblock, one team member had to count the Buddha statues within a marked section of the temple (582) to receive their next clue, which directed them to the Pit Stop: Buddha Park."
+        }
+      ]
     },
     {
       "leg_number": 9,
       "route_header": "Laos",
       "itinerary": [
-        "Vang Vieng"
+        "Vientiane (Vientiane Railway Station) \u2192 Vang Vieng (Vang Vieng Railway Station)",
+        "Vang Vieng (Sky Club Pub & Restaurant)",
+        "Vang Vieng (Wat Si Sou Mang)",
+        "Vang Vieng (Champathong Garden Resort or Pakpor Primary School)",
+        "Vang Vieng (Blue Bridge \u2192 Tham Chang)"
       ],
-      "narrative": "",
-      "tasks": []
+      "narrative": "At the start of this leg, teams were instructed to travel by train to Vang Vieng. Once there, teams found their next clue in a marked songthaew outside of the railway station sending them to the Sky Club Pub & Restaurant.",
+      "tasks": [
+        {
+          "task_type": "Roadblock",
+          "description": "In this leg's Roadblock, one team member had to fly on a paramotor and spot the name of their next destination \u2013 Wat Si Sou Mang \u2013 from 1,000 feet (300 m) in the air. Only three paramotors were available at a time."
+        },
+        {
+          "task_type": "Roadblock",
+          "description": "After the Roadblock, teams found their next clue at Wat Si Sou Mang."
+        },
+        {
+          "task_type": "Detour",
+          "description": "This leg's Detour was a choice between Stalks or Steps. In Stalks, teams had to harvest eight kilograms (18 lb) of rice stalks, tie the stalks into bundles, load the bundles onto bamboo carriers, bring the carriers to a river, and lay the bundles on a tarpaulin to receive their next clue. In Steps, teams had to perform a Lao bamboo dance to receive their next clue."
+        },
+        {
+          "task_type": "Detour",
+          "description": "After the Detour, teams had find their next clue by the blue bridge. Teams then had to paddle a kayak two miles (3.2 km) down the Nam Song River to the Pit Stop: Tham Chang."
+        }
+      ]
     },
     {
       "leg_number": 10,
       "route_header": "Laos \u2192 Australia",
       "itinerary": [
-        "Melbourne, Australia",
+        "Vientiane (Wattay International Airport) \u2192 Melbourne, Australia (Melbourne Airport)",
+        "Melbourne (Go Kart Club of Victoria)",
         "Melbourne (Hosier Lane)",
+        "Melbourne (Flinders Street Station \u2192 Yarra Park)",
         "Melbourne (Melbourne Cricket Ground)",
+        "Melbourne (Melbourne Park \u2013 Western Courts)",
+        "Melbourne (Melbourne Park \u2192 Russell Street/Flinders Street)",
         "Melbourne (Royal Exhibition Building \u2013 Carlton Gardens)"
       ],
-      "narrative": "",
-      "tasks": []
+      "narrative": "At the start of this leg, teams were instructed to fly to Melbourne, Australia. Once there, teams had to travel by taxi to the Go Kart Club of Victoria to find their next clue. From Hosier Lane, teams had to travel by tram to the Melbourne Cricket Ground. There, teams had to climb up one of the light towers, retrieve two bags of letters, rappel 250 feet (76 m) to the ground, and arrange the letters to spell their next location \u2013 Melbourne Park \u2013 and receive their next clue. Teams then had to play tennis on an Australian Open practice court and complete a rally of 35 consecutive shots to receive their next clue, which directed them to travel on foot or by tram to the Pit Stop: the Carlton Gardens outside the Royal Exhibition Building.",
+      "tasks": [
+        {
+          "task_type": "Roadblock",
+          "description": "In a combined Roadblock and Head-to-Head, one racer from each team competed in a five-way go-kart race. The first team member to complete a four-lap heat received their next clue, while the losing racers competed in another race. The last remaining racer had to complete a penalty heat before they could continue racing. Erin & Javi lost the Head-to-Head."
+        },
+        {
+          "task_type": "Roadblock",
+          "description": "After the Roadblock, teams had to travel to Hosier Lane and search the laneway's street art for four painted images from previous legs and unlock a clue box camouflaged into the laneway using the associated leg numbers. The correct combination was:"
+        }
+      ]
     },
     {
       "leg_number": 11,
       "route_header": "Australia \u2192 New Zealand",
       "itinerary": [
-        "Christchurch, New Zealand",
+        "Melbourne (Melbourne Airport) \u2192 Christchurch, New Zealand (Christchurch Airport)",
+        "Springfield (Lake Caesar)",
+        "Springfield (Waimakariri River)",
         "Christchurch (Avon River)",
         "Christchurch (Edmonds Band Rotunda)",
-        "Christchurch (Christchurch Botanic Gardens)"
+        "Christchurch (Christchurch Botanic Gardens \u2013 Peacock Fountain)"
       ],
-      "narrative": "All Blacks captain Scott Barrett appeared as the Pit Stop greeter during this leg.",
+      "narrative": "At the start of this leg, teams were instructed to fly to Christchurch, New Zealand. Once there, teams found a clue on a marked car outside the airport and had to drive to Lake Caesar. All Blacks captain Scott Barrett appeared as the Pit Stop greeter during this leg.",
       "tasks": []
     },
     {
       "leg_number": 12,
       "route_header": "New Zealand \u2192 United States",
       "itinerary": [
+        "Third place:",
         "Honolulu, Hawaii"
       ],
       "narrative": "",
