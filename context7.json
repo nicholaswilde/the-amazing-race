@@ -1,0 +1,10 @@
+{
+  "$schema": "https://context7.com/schema/context7.json",
+  "projectTitle": ":card_index_dividers: The Amazing Race Dataset & AI Training Corpus :checkered_flag: <img src=\"dev/images/theamazingrace hex.png\" align=\"right\" height=\"240\" alt=\"theamazingrace hex sticker\" />",
+  "description": "A comprehensive tidy dataset and AI training corpus for the TV show The Amazing Race",
+  "folders": [
+    "docs",
+    "tidytuesday",
+    "data"
+  ]
+}
