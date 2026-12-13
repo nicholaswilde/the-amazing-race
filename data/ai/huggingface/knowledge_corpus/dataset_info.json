@@ -7,8 +7,8 @@
   "splits": {
     "train": {
       "name": "train",
-      "num_bytes": 467306,
-      "num_examples": 788,
+      "num_bytes": 473506,
+      "num_examples": 801,
       "dataset_name": "knowledge_corpus"
     }
   }

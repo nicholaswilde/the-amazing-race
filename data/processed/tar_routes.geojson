@@ -20232,6 +20232,368 @@
         "distance_km": 12100.0,
         "winners": "Jas and Jag Bains"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -123.114,
+          49.2609
+        ]
+      },
+      "properties": {
+        "feature_type": "waypoint",
+        "version": "US",
+        "season": 39,
+        "leg_number": 1,
+        "city": "Vancouver",
+        "country": "CAN",
+        "continent": "North America",
+        "route_header": "Canada",
+        "itinerary_stops": 5,
+        "tasks_count": 4
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -3.7035,
+          40.4168
+        ]
+      },
+      "properties": {
+        "feature_type": "waypoint",
+        "version": "US",
+        "season": 39,
+        "leg_number": 2,
+        "city": "Madrid",
+        "country": "ESP",
+        "continent": "Europe",
+        "route_header": "Canada → Spain",
+        "itinerary_stops": 7,
+        "tasks_count": 4
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.0089,
+          31.63
+        ]
+      },
+      "properties": {
+        "feature_type": "waypoint",
+        "version": "US",
+        "season": 39,
+        "leg_number": 3,
+        "city": "Marrakesh",
+        "country": "MAR",
+        "continent": "Africa",
+        "route_header": "Spain → Morocco",
+        "itinerary_stops": 6,
+        "tasks_count": 4
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -8.0089,
+          31.63
+        ]
+      },
+      "properties": {
+        "feature_type": "waypoint",
+        "version": "US",
+        "season": 39,
+        "leg_number": 4,
+        "city": "Marrakesh",
+        "country": "MAR",
+        "continent": "Africa",
+        "route_header": "Morocco",
+        "itinerary_stops": 4,
+        "tasks_count": 1
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.8184,
+          41.3281
+        ]
+      },
+      "properties": {
+        "feature_type": "waypoint",
+        "version": "US",
+        "season": 39,
+        "leg_number": 5,
+        "city": "Tirana",
+        "country": "ALB",
+        "continent": "Europe",
+        "route_header": "Morocco → Albania",
+        "itinerary_stops": 6,
+        "tasks_count": 4
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.8184,
+          41.3281
+        ]
+      },
+      "properties": {
+        "feature_type": "waypoint",
+        "version": "US",
+        "season": 39,
+        "leg_number": 6,
+        "city": "Tirana",
+        "country": "ALB",
+        "continent": "Europe",
+        "route_header": "Albania",
+        "itinerary_stops": 7,
+        "tasks_count": 4
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.8428,
+          6.9344
+        ]
+      },
+      "properties": {
+        "feature_type": "waypoint",
+        "version": "US",
+        "season": 39,
+        "leg_number": 7,
+        "city": "Colombo",
+        "country": "LKA",
+        "continent": "Asia",
+        "route_header": "Albania → Sri Lanka",
+        "itinerary_stops": 8,
+        "tasks_count": 4
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          102.6134,
+          17.9641
+        ]
+      },
+      "properties": {
+        "feature_type": "waypoint",
+        "version": "US",
+        "season": 39,
+        "leg_number": 8,
+        "city": "Vientiane",
+        "country": "LAO",
+        "continent": "Asia",
+        "route_header": "Sri Lanka → Laos",
+        "itinerary_stops": 8,
+        "tasks_count": 3
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          102.4564,
+          18.9539
+        ]
+      },
+      "properties": {
+        "feature_type": "waypoint",
+        "version": "US",
+        "season": 39,
+        "leg_number": 9,
+        "city": "Vang Vieng",
+        "country": "LAO",
+        "continent": "Asia",
+        "route_header": "Laos",
+        "itinerary_stops": 5,
+        "tasks_count": 4
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          144.9632,
+          -37.8142
+        ]
+      },
+      "properties": {
+        "feature_type": "waypoint",
+        "version": "US",
+        "season": 39,
+        "leg_number": 10,
+        "city": "Melbourne",
+        "country": "AUS",
+        "continent": "Oceania",
+        "route_header": "Laos → Australia",
+        "itinerary_stops": 8,
+        "tasks_count": 2
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          172.6364,
+          -43.531
+        ]
+      },
+      "properties": {
+        "feature_type": "waypoint",
+        "version": "US",
+        "season": 39,
+        "leg_number": 11,
+        "city": "Christchurch",
+        "country": "NZL",
+        "continent": "Oceania",
+        "route_header": "Australia → New Zealand",
+        "itinerary_stops": 8,
+        "tasks_count": 4
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -115.9092,
+          33.5148
+        ]
+      },
+      "properties": {
+        "feature_type": "waypoint",
+        "version": "US",
+        "season": 39,
+        "leg_number": 12,
+        "city": "North Shore",
+        "country": "USA",
+        "continent": "North America",
+        "route_header": "New Zealand → United States",
+        "itinerary_stops": 9,
+        "tasks_count": 4
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -123.114,
+            49.2609
+          ],
+          [
+            -3.7035,
+            40.4168
+          ],
+          [
+            -8.0089,
+            31.63
+          ],
+          [
+            -8.0089,
+            31.63
+          ],
+          [
+            19.8184,
+            41.3281
+          ],
+          [
+            19.8184,
+            41.3281
+          ],
+          [
+            79.8428,
+            6.9344
+          ],
+          [
+            102.6134,
+            17.9641
+          ],
+          [
+            102.4564,
+            18.9539
+          ],
+          [
+            144.9632,
+            -37.8142
+          ],
+          [
+            172.6364,
+            -43.531
+          ],
+          [
+            -115.9092,
+            33.5148
+          ]
+        ]
+      },
+      "properties": {
+        "feature_type": "route",
+        "version": "US",
+        "season": 39,
+        "n_legs": 12,
+        "destinations": [
+          "Vancouver",
+          "Madrid",
+          "Marrakesh",
+          "Marrakesh",
+          "Tirana",
+          "Tirana",
+          "Colombo",
+          "Vientiane",
+          "Vang Vieng",
+          "Melbourne",
+          "Christchurch",
+          "North Shore"
+        ],
+        "countries": [
+          "CAN",
+          "ESP",
+          "MAR",
+          "ALB",
+          "LKA",
+          "LAO",
+          "AUS",
+          "NZL",
+          "USA"
+        ],
+        "continents": [
+          "North America",
+          "Europe",
+          "Africa",
+          "Asia",
+          "Oceania"
+        ],
+        "route_summary": "Vancouver (CAN) → Madrid (ESP) → Marrakesh (MAR) → Marrakesh (MAR) → Tirana (ALB) → Tirana (ALB) → Colombo (LKA) → Vientiane (LAO) → Vang Vieng (LAO) → Melbourne (AUS) → Christchurch (NZL) → North Shore (USA)",
+        "distance_miles": 25000.0,
+        "distance_km": 40000.0,
+        "winners": "Erin Taylor & Javi Vintimilla"
+      }
     }
   ]
 }

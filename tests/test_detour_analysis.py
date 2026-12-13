@@ -225,22 +225,22 @@ def test_detour_analyzer_real_dataset() -> None:
     """Verify DetourAnalyzer against real processed dataset."""
     analyzer = DetourAnalyzer()
     us_metrics = analyzer.analyze(version="US")
-    assert us_metrics.total_detours == 379
-    assert us_metrics.total_branches == 758
+    assert us_metrics.total_detours == 386
+    assert us_metrics.total_branches == 772
     assert us_metrics.unchosen_branch_count == 46
-    assert us_metrics.total_team_legs == 2499
-    assert us_metrics.clean_single_count == 2076
-    assert us_metrics.voluntary_switch_count == 363
-    assert us_metrics.forced_dual_count == 60
-    assert abs(us_metrics.clean_single_elim_rate - 0.0742) < 0.005
-    assert abs(us_metrics.voluntary_switch_elim_rate - 0.2369) < 0.005
-    assert abs(us_metrics.forced_dual_elim_rate - 0.4833) < 0.005
+    assert us_metrics.total_team_legs == 2551
+    assert us_metrics.clean_single_count == 2113
+    assert us_metrics.voluntary_switch_count == 373
+    assert us_metrics.forced_dual_count == 65
+    assert abs(us_metrics.clean_single_elim_rate - 0.0724) < 0.005
+    assert abs(us_metrics.voluntary_switch_elim_rate - 0.2386) < 0.005
+    assert abs(us_metrics.forced_dual_elim_rate - 0.4769) < 0.005
 
     all_metrics = analyzer.analyze(version="ALL")
-    assert all_metrics.total_detours == 555
-    assert all_metrics.total_branches == 1110
+    assert all_metrics.total_detours == 562
+    assert all_metrics.total_branches == 1124
     assert all_metrics.unchosen_branch_count == 48
-    assert all_metrics.total_team_legs == 3563
+    assert all_metrics.total_team_legs == 3615
 
 
 def test_cli_detour_command() -> None:

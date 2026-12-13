@@ -449,10 +449,10 @@ def test_exploratory_analysis_render_and_empty():
         "detour",
     }
     assert us_metrics["speedbump"].total_instances == 44
-    assert us_metrics["uturn"].total_victims == 61
+    assert us_metrics["uturn"].total_victims == 66
     assert us_metrics["fastforward"].total_instances == 54
-    assert us_metrics["leg1"].total_leg1_winners == 41
-    assert us_metrics["detour"].total_detours == 379
+    assert us_metrics["leg1"].total_leg1_winners == 42
+    assert us_metrics["detour"].total_detours == 386
 
     datasets = load_all_datasets(include_in_progress=False)
     mock_tab = MagicMock()

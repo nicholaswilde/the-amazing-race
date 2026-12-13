@@ -49,33 +49,33 @@ def test_normalize_and_user_resolution():
 
 
 def test_uturn_analyzer_us_metrics():
-    """Verify empirical metrics for 61 US U-Turn victim instances."""
+    """Verify empirical metrics for 66 US U-Turn victim instances."""
     analyzer = UTurnAnalyzer()
     metrics = analyzer.analyze(version="US")
 
     assert isinstance(metrics, UTurnMetrics)
     assert metrics.version == "US"
-    assert metrics.total_victims == 61
+    assert metrics.total_victims == 66
 
     # Immediate lethality & survival
-    assert metrics.eliminated_on_leg_count == 30
-    assert metrics.eliminated_on_leg_rate == pytest.approx(0.4918, abs=0.01)
-    assert metrics.survived_leg_count == 31
-    assert metrics.survived_leg_rate == pytest.approx(0.5082, abs=0.01)
+    assert metrics.eliminated_on_leg_count == 32
+    assert metrics.eliminated_on_leg_rate == pytest.approx(0.4848, abs=0.01)
+    assert metrics.survived_leg_count == 34
+    assert metrics.survived_leg_rate == pytest.approx(0.5152, abs=0.01)
 
     # Placement recovery on leg
-    assert metrics.leg_podium_count == 4
-    assert metrics.leg_podium_rate == pytest.approx(0.0656, abs=0.01)
-    assert metrics.mean_placement == pytest.approx(5.92, abs=0.05)
+    assert metrics.leg_podium_count == 5
+    assert metrics.leg_podium_rate == pytest.approx(0.0758, abs=0.01)
+    assert metrics.mean_placement == pytest.approx(5.91, abs=0.05)
     assert metrics.median_placement == 6.0
 
     # Post-U-Turn survival lag & final conversion
-    assert metrics.mean_survival_lag == pytest.approx(2.08, abs=0.05)
-    assert metrics.survivor_mean_survival_lag == pytest.approx(4.10, abs=0.05)
+    assert metrics.mean_survival_lag == pytest.approx(2.02, abs=0.05)
+    assert metrics.survivor_mean_survival_lag == pytest.approx(3.91, abs=0.05)
     assert metrics.podium_count == 15
-    assert metrics.podium_rate == pytest.approx(0.2459, abs=0.01)
+    assert metrics.podium_rate == pytest.approx(0.2273, abs=0.01)
     assert metrics.winner_count == 4
-    assert metrics.winner_rate == pytest.approx(0.0656, abs=0.01)
+    assert metrics.winner_rate == pytest.approx(0.0606, abs=0.01)
 
     # Double U-Turn Chain vs Defensive Burns
     assert metrics.chain_uturn_count == 9
@@ -88,14 +88,14 @@ def test_uturn_analyzer_us_metrics():
     assert metrics.intentional_defensive_burn_elim_rate == pytest.approx(1.0, abs=0.01)
 
     # Blind vs Public vs Vote dynamics
-    assert metrics.total_users == 53
+    assert metrics.total_users == 55
     assert metrics.blind_users_count == 9
-    assert metrics.public_users_count == 44
+    assert metrics.public_users_count == 46
     assert metrics.blind_user_retaliation_rate == pytest.approx(0.1111, abs=0.01)
-    assert metrics.public_user_retaliation_rate == pytest.approx(0.1818, abs=0.01)
+    assert metrics.public_user_retaliation_rate == pytest.approx(0.1739, abs=0.01)
     assert metrics.blind_victim_elim_rate == pytest.approx(0.6667, abs=0.01)
-    assert metrics.public_victim_elim_rate == pytest.approx(0.4773, abs=0.01)
-    assert metrics.vote_victim_elim_rate == pytest.approx(0.375, abs=0.01)
+    assert metrics.public_victim_elim_rate == pytest.approx(0.4783, abs=0.01)
+    assert metrics.vote_victim_elim_rate == pytest.approx(0.3636, abs=0.01)
 
 
 def test_uturn_champions_and_defensive_burns():
@@ -130,12 +130,12 @@ def test_uturn_international_and_dataframe_export():
     assert aus_metrics.eliminated_on_leg_count == 3
 
     all_metrics = analyzer.analyze(version="ALL")
-    assert all_metrics.total_victims == 91
-    assert all_metrics.eliminated_on_leg_count == 39
+    assert all_metrics.total_victims == 96
+    assert all_metrics.eliminated_on_leg_count == 41
 
     df = analyzer.to_dataframe(version="US")
     assert isinstance(df, pd.DataFrame)
-    assert len(df) == 61
+    assert len(df) == 66
     for col in [
         "version",
         "season",
@@ -153,7 +153,7 @@ def test_uturn_international_and_dataframe_export():
         assert col in df.columns
 
     summary = analyzer.summary_dict(version="US")
-    assert summary["total_victims"] == 61
+    assert summary["total_victims"] == 66
     assert "instances" not in summary
     assert "burn_events" not in summary
 
@@ -183,8 +183,8 @@ def test_uturn_cli(cli_runner: CliRunner):
     assert (
         "U-Turn Lethality, Retaliation & Defensive Burn Analysis (US)" in res_us.output
     )
-    assert "Total U-Turn Victims: 61" in res_us.output
-    assert "Eliminated on U-Turn Leg: 30 (49.2%)" in res_us.output
+    assert "Total U-Turn Victims: 66" in res_us.output
+    assert "Eliminated on U-Turn Leg: 32 (48.5%)" in res_us.output
 
     res_full = cli_runner.invoke(app, ["uturn", "--instances", "--burns"])
     assert res_full.exit_code == 0

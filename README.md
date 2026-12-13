@@ -264,16 +264,15 @@ All-time leg destinations across 6 continents and the historical evolution of ra
 ## :crystal_ball: Empirical Season Predictions
 
 <!-- TAR_PREDICTIONS_START -->
-### :trophy: Live Empirical Predictions (Season 39 - After Leg 10)
+### :trophy: Live Empirical Predictions (Season 39 - After Leg 12)
 
 Probabilistic forecasts computed via multi-factor log-odds calibrated against 38 historical seasons. See [docs/predictions.md](docs/predictions.md) for full weekly trajectory ledgers and outcome accuracy tracking.
 
 | Rank | Team | Relationship | Avg Age | Avg Place | Express Pass | Win Prob | Finale Prob (Top 3) |
 | :---: | :--- | :--- | :---: | :---: | :---: | :---: | :---: |
-| 1 | **Erin & Javi** | Married | 29 | 4.6 | Used | **36.0%** | **95.0%** |
-| 2 | **Conner & Garrett** | Childhood Friends | 27 | 3.7 | Used | **32.2%** | **95.0%** |
-| 3 | **Ali & Joanna** | Pro Athletes/Moms | 43 | 4.7 | Used | **19.7%** | **60.2%** |
-| 4 | **Anuar & Andrea** | Father & Daughter | 42 | 4.4 | Used | **12.1%** | **38.9%** |
+| 1 | **Erin & Javi** | Married | 29 | 4.0 | Used | **42.4%** | **95.0%** |
+| 2 | **Conner & Garrett** | Childhood Friends | 27 | 3.5 | Used | **35.6%** | **95.0%** |
+| 3 | **Ali & Joanna** | Pro Athletes/Moms | 43 | 4.3 | Used | **22.0%** | **66.6%** |
 
 > [!NOTE]
 > Predictions update automatically after each broadcast episode via `task ingest:run` or `task predict -- --update-docs`. See [docs/predictions.md](docs/predictions.md) for all historical leg snapshots.

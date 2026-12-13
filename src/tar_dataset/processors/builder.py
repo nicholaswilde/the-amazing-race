@@ -312,6 +312,7 @@ KNOWN_CELEBRITY_HOMETOWNS: dict[str, tuple[str, str]] = {
 }
 
 COUNTRY_INFO: dict[str, tuple[str, str]] = {
+    "Albania": ("ALB", "Europe"),
     "Argentina": ("ARG", "South America"),
     "Armenia": ("ARM", "Asia"),
     "Australia": ("AUS", "Oceania"),
